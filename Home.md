@@ -1,5 +1,7 @@
 # Coming Soon!
 ### Because I Said So
+## Subscriber Counts
+last updated 10/17/2020
 `<html><body>
 <table>
 <tr>
