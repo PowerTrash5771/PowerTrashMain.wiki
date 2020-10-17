@@ -1,5 +1,16 @@
 # Coming Soon!
 ### Because I Said So
 `<html><body>
-<iframe src="https://powertrash5771.github.io/PowerTrashMain/redesign.html"></iframe>
+<table>
+<tr>
+<th>Power Trash 5771</th>
+<th>TrashCloudTV</th>
+<th>PowerTrash Friends</th>
+</tr>
+<tr>
+<td>18</td>
+<td>4</td>
+<td>3</td>
+</tr>
+</table>
 </body></html>`
