@@ -1,6 +1,7 @@
 # Coming Soon!
 ### Because I Said So
-### here is some code
 `<html><body>
-<h1>DOGS</h1>
+<center>
+<iframe src="https://powertrash5771.github.io/PowerTrashMain/redesign.html"></iframe>
+</center>
 </body></html>`
